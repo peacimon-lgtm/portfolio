@@ -1,0 +1,20 @@
+UPLOAD ALL FILES TO THE MAIN REPOSITORY PAGE
+
+Upload these files individually. Do not rename them:
+
+1. index.html
+2. simon-peace.webp
+3. ecommerce-results.webp
+4. education-results.webp
+5. ai-lead-workflow.webp
+6. ai-admission-workflow.webp
+7. favicon.png
+
+All seven files must appear together on the repository's main Code page.
+
+GitHub Pages settings:
+- Source: Deploy from a branch
+- Branch: main
+- Folder: /(root)
+
+After publishing, open the Pages URL—not the index.html file inside GitHub.
